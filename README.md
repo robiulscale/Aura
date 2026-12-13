@@ -65,7 +65,14 @@ app/src/main/java/com/example/
 - If you fork or clone this repository for your own Firebase project, replace `app/google-services.json` and `recaptcha_site_key` in `app/src/main/res/values/firebase_applet_config.xml` with your own Firebase project values.
 
 ### 2. Generate Release APK / Play Store App Bundle (AAB)
-- **In Google AI Studio:** Open the settings/export menu and choose **Generate APK / AAB** (or **Push to GitHub**). AI Studio signs release builds automatically using your configured upload keystore.
+- **Automatic via GitHub Actions (No PC / Android Studio needed):**
+  - This repository includes `.github/workflows/android-release.yml`.
+  - Pushing to `main`, creating a `v*` tag, publishing a GitHub Release, or clicking **Run workflow** in the **Actions** tab automatically builds `Aura-release.apk`, `Aura-debug.apk`, and `Aura-release.aab`.
+  - On any GitHub Release (`v*` tag or published release), the workflow automatically attaches the built `.apk` and `.aab` files to the release page.
+  - For consistent Play Store signing across updates, add these repository secrets in **GitHub → Settings → Secrets and variables → Actions**:
+    - `KEYSTORE_BASE64` (base64-encoded `my-upload-key.jks` with key alias `upload`)
+    - `STORE_PASSWORD`
+    - `KEY_PASSWORD`
 - **In Android Studio / Gradle CLI:**
   1. Generate your upload keystore (`my-upload-key.jks` with key alias `upload`) and keep it outside the Git repository.
   2. Export signing credentials in your environment:
