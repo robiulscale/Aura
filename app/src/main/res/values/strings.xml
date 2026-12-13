@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Aura</string>
+
+    <!-- Header & Status -->
+    <string name="assistant_title">Aura</string>
+    <string name="assistant_subtitle">Bilingual Voice &amp; Action Assistant</string>
+    <string name="status_idle">Idle</string>
+    <string name="status_listening">Listening</string>
+    <string name="status_thinking">Thinking</string>
+    <string name="status_speaking">Speaking</string>
+
+    <!-- Controls & Accessibility -->
+    <string name="cd_voice_toggle_on">Mute voice replies</string>
+    <string name="cd_voice_toggle_off">Unmute voice replies</string>
+    <string name="cd_clear_chat">Reset conversation</string>
+    <string name="cd_workspace_open">Open productivity workspace</string>
+    <string name="cd_mic_start">Start voice input</string>
+    <string name="cd_mic_stop">Stop voice input</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_voice_orb">Interactive voice assistant orb</string>
+
+    <!-- Inputs & Prompts -->
+    <string name="input_placeholder">Ask Aura in English or বাংলা…</string>
+    <string name="mic_permission_needed">Microphone permission is required for voice commands. You can still type below or grant access in settings.</string>
+    <string name="speech_unavailable_fallback">Device speech recognition is unavailable right now. Type your command below or tap a quick prompt.</string>
+    <string name="workspace_title">Workspace</string>
+    <string name="quick_tile_label">Ask Aura</string>
+    <string name="cd_assistant_setup">Shortcut and default assistant setup</string>
+    <string name="confirm_action">Confirm</string>
+    <string name="cancel_action">Cancel</string>
+</resources>
